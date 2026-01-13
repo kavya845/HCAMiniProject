@@ -1,0 +1,39 @@
+@page
+@model HCAMiniEHR.Pages.Appointments.IndexModel
+
+@{
+    ViewData["Title"] = "Appointments";
+}
+
+<h1>Appointments</h1>
+
+<p>
+    <a asp-page="Create" class="btn btn-primary">Create New Appointment</a>
+</p>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Patient</th>
+            <th>Reason</th>
+            <th>Doctor</th>
+            <th>Lab Orders</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Appointments) {
+        <tr>
+            <td>@item.Date</td>
+            <td>@item.Patient?.Name</td>
+            <td>@item.Reason</td>
+            <td>@item.DoctorName</td>
+            <td>@item.LabOrders.Count</td>
+            <td>
+                <!-- Edit/Delete omitted for brevity but can be added similarly -->
+                 <a asp-page="/LabOrders/Create" asp-route-appointmentId="@item.Id" class="btn btn-sm btn-info">Add Lab Order</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

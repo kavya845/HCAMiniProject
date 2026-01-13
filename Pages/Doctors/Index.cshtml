@@ -1,0 +1,37 @@
+@page
+@model HCAMiniEHR.Pages.Doctors.IndexModel
+
+@{
+    ViewData["Title"] = "Doctors";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="display-4"><i class="bi bi-person-badge"></i> Doctors</h1>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead class="table-light">
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Specialty</th>
+                        <th>Contact Info</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var item in Model.Doctor) {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.FirstName)</td>
+                        <td>@Html.DisplayFor(modelItem => item.LastName)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Specialty)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ContactInfo)</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

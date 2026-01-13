@@ -1,0 +1,52 @@
+@page
+@model HCAMiniEHR.Pages.Report.IndexModel
+
+@{
+    ViewData["Title"] = "Report";
+}
+
+<h1>Report</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <h4>Lab Orders</h4>
+        <ul class="list-group mb-3">
+            <li class="list-group-item">Completed: <strong>@Model.CompletedLabOrders</strong></li>
+            <li class="list-group-item">Pending: <strong>@Model.PendingLabOrders</strong></li>
+        </ul>
+
+        <h4>Appointments per Doctor</h4>
+        <table class="table table-sm table-bordered mb-3">
+            <thead>
+                <tr>
+                    <th>Doctor</th>
+                    <th>Appointments</th>
+                </tr>
+            </thead>
+            <tbody>
+@foreach (var row in Model.AppointmentsPerDoctor) {
+                <tr>
+                    <td>@row.DoctorName</td>
+                    <td>@row.AppointmentCount</td>
+                </tr>
+}
+            </tbody>
+        </table>
+    </div>
+
+    <div class="col-md-6">
+        <h4>Patients with No Follow-up</h4>
+        @if (!Model.PatientsWithNoFollowUp.Any())
+        {
+            <p><em>No patients match the criteria.</em></p>
+        }
+        else
+        {
+            <ul class="list-group">
+@foreach (var name in Model.PatientsWithNoFollowUp) {
+                <li class="list-group-item">@name</li>
+}
+            </ul>
+        }
+    </div>
+</div>

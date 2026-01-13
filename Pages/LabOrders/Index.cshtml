@@ -1,0 +1,46 @@
+@page
+@model HCAMiniEHR.Pages.LabOrders.IndexModel
+
+@{
+    ViewData["Title"] = "Lab Orders";
+}
+
+<h1>Lab Orders</h1>
+
+<p>
+    <!-- Typically created from Appointment, but generic create link here too -->
+    <a asp-page="Create" class="btn btn-primary">Create New Lab Order</a>
+</p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Order Date</th>
+            <th>Test Name</th>
+            <th>Status</th>
+            <th>Patient</th>
+           
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.LabOrders) {
+        <tr>
+            <td>@item.OrderDate</td>
+            <td>@item.TestName</td>
+            <td>
+                <span class="badge bg-@(item.Status == "Pending" ? "warning" : "success")">@item.Status</span>
+            </td>
+            <td>@item.Appointment?.Patient?.Name</td>
+            
+            <td>
+                @if (item.Status == "Pending")
+                {
+                    <form method="post" asp-page-handler="MarkAsCompleted" asp-route-id="@item.Id" style="display:inline;">
+                        <button type="submit" class="btn btn-sm btn-success">Mark as Completed</button>
+                    </form>
+                }
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
