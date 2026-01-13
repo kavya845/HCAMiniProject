@@ -4022,11 +4022,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Admin\\Downloads\\HCAMiniProject\\HCAMiniProject\\HCAMiniProject.csproj",
+      "projectUniqueName": "C:\\git\\HCAMiniProject\\HCAMiniProject.csproj",
       "projectName": "HCAMiniProject",
-      "projectPath": "C:\\Users\\Admin\\Downloads\\HCAMiniProject\\HCAMiniProject\\HCAMiniProject.csproj",
+      "projectPath": "C:\\git\\HCAMiniProject\\HCAMiniProject.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Admin\\Downloads\\HCAMiniProject\\HCAMiniProject\\obj\\",
+      "outputPath": "C:\\git\\HCAMiniProject\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

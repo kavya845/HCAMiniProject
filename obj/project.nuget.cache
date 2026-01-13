@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ENbOr91MOz8=",
+  "dgSpecHash": "5JBi90xLQOU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Admin\\Downloads\\HCAMiniProject\\HCAMiniProject\\HCAMiniProject.csproj",
+  "projectFilePath": "C:\\git\\HCAMiniProject\\HCAMiniProject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Admin\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\Admin\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
