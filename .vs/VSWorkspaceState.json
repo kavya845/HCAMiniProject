@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Migrations",
+    "\\Models",
+    "\\Pages",
+    "\\Pages\\Doctors",
+    "\\Pages\\LabOrders",
+    "\\Pages\\Patients",
+    "\\Properties",
+    "\\Services",
+    "\\wwwroot"
+  ],
+  "PreviewInSolutionExplorer": false
+}
