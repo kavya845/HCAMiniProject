@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HCAMiniProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4ff597fc36bb732e52708e3110a8acf3a5294f5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9a9ebd4c5b36a3704fd0bdb3654aec0ca114612")]
 [assembly: System.Reflection.AssemblyProductAttribute("HCAMiniProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HCAMiniProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
